@@ -1,0 +1,11 @@
+{
+  "name": "cnlabstuff",
+  "version": "1.0.0",
+  "description": "A comprehensive multi-user communication application for Local Area Networks (LAN) featuring video conferencing, audio chat, screen sharing, text messaging, and file transfer.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
